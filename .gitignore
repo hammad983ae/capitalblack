@@ -4,3 +4,5 @@ next-env.d.ts
 *.tsbuildinfo
 .env*.local
 .firecrawl/*.html
+.firecrawl/*.png
+config.bat
